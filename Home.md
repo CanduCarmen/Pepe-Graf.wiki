@@ -1,1 +1,4 @@
-Welcome to the Pepe-Graf wiki!
+Это набор нод для obsidian который был создан на основе подписок и подписчиков игроков pepelend. Скрипт на сбор страниц и их обработку наслопил за 1,5 дня если хотите с ним побаловаться он лежит в релизах. Для того чтобы ознакомиться с древом графов разархевируте obsidian_notes.zip в папку хранилища obsidian которую вы создали при первом запуске.
+<img width="1276" height="971" alt="изображение" src="https://github.com/user-attachments/assets/9fca17c9-f1a5-43d3-b3fa-489e7ddba4c6" />
+назови их всех докажи что у тебя нет личной жизни
+<img width="1415" height="953" alt="изображение" src="https://github.com/user-attachments/assets/a2b5219d-915b-4cff-99b1-c03f4904b292" />
