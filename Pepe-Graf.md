@@ -3,5 +3,5 @@
 
 https://github.com/user-attachments/assets/be7d7dfc-3444-4e94-aeb2-fe566d564679
 
-<img width="1800" height="500" alt="изображение" src="https://github.com/user-attachments/assets/6370801d-73e6-40ad-ac59-39b671328d96" />
+<img width="1800" height="520" alt="изображение" src="https://github.com/user-attachments/assets/6370801d-73e6-40ad-ac59-39b671328d96" />
 
